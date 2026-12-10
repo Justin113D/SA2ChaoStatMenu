@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 
 #include "SA2ModLoader.h"
 #include <string>
@@ -982,7 +982,7 @@ std::string BodyType[6] = {
 	"None",
 };
 
-std::string Animal[25] = {
+std::string Animal[55] = {
 	"Penguin",
 	"Seal",
 	"Otter",
@@ -1008,6 +1008,36 @@ std::string Animal[25] = {
 	"Green Chaos Drive",
 	"Red Chaos Drive",
 	"Purple Chaos Drive",
+	"SADX- Seal",
+	"SADX- Penguin",
+	"SADX- Otter",
+	"SADX- Peacock",
+	"SADX- Swallow",
+	"SADX- Parrot",
+	"SADX- Deer",
+	"SADX- Rabbit",
+	"SADX- Kangaroo",
+	"SADX- Gorilla",
+	"SADX- Lion",
+	"SADX- Elephant",
+	"SADX- Mole",
+	"SADX- Koala",
+	"SADX- Skunk",
+	"CWE- Bee",
+	"CWE- Ladybird",
+	"CWE- Scorpion",
+	"Animal19",
+	"Animal20",
+	"Animal21",
+	"Animal22",
+	"Animal23",
+	"Animal24",
+	"Animal25",
+	"Animal26",
+	"Animal27",
+	"Animal28",
+	"Animal29",
+	"Animal30"
 };
 
 std::string SetZero(int number, int count)
